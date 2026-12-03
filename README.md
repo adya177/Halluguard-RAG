@@ -39,6 +39,17 @@ python -m unittest tests/test_pipeline.py
 
 ---
 
+## Technologies, Languages & Tools
+
+- **Programming languages:** Python for the RAG model and evaluation suite; JavaScript, HTML5, and CSS for the browser dashboard; Batch (`.bat`) for the Windows demo launcher.
+- **Dashboard libraries:** Tailwind CSS for styling and Chart.js for interactive benchmark charts, loaded from public CDNs; Google Fonts provides Inter and JetBrains Mono.
+- **Python stack:** Python standard library for the core implementation, with optional NumPy acceleration and Matplotlib plotting support.
+- **Development and deployment tools:** Git and GitHub for version control and source hosting; GitHub Pages for the static dashboard.
+- **Testing:** Python's built-in `unittest` framework for the pipeline tests.
+
+GitHub Pages serves the static HTML dashboard. It does not run the Python model; run that locally with Python.
+
+---
 ## File Structure
 ```
 halluguard_rag/
