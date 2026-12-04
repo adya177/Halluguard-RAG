@@ -1,14 +1,4 @@
 # HalluGuard-RAG: Advanced Implementation & Evaluation Suite
-### CAT-3 Mini Project Defense · Department of Computer Science & Engineering, Dayananda Sagar University
-
-**Authors:**
-- **Adya** (USN: `[USN omitted]` · `[contact details omitted]`)
-- **Kapika Achumi** (USN: `[USN omitted]` · `[contact details omitted]`)
-- **Kaushik Chatterjee** (USN: `[USN omitted]` · `[contact details omitted]`)
-- **Kanika Payal** (USN: `[USN omitted]` · `[contact details omitted]`)
-- **Faculty Guide:** **Prof. Akmal Ahmad** (`[contact details omitted]`)
-
----
 
 ## Live Demo
 
